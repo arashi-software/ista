@@ -20,7 +20,7 @@ https://github.com/user-attachments/assets/609a006d-5d6b-4545-a644-47e0ea8bc4f1
 
 ### Build
 ```sh
-nimble install gh:arashi-software/ista
+nimble install https://github.com/arashi-software/ista
 ```
 
 ## Usage
